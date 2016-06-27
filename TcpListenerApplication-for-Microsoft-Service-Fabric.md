@@ -8,7 +8,9 @@ Stateless サービスで稼働することを確認できました。
 実際の運用には、まだいくつかの課題があります。
 
 ・Azureポータルにて、ServiceFabricに対し複数のIPアドレスendpointを作成できない？
+
 　　→ ServiceFabricセットで1ポート1サービスしか提供できない
+
 
 ・SSL
 
